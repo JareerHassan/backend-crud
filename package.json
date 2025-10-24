@@ -1,0 +1,23 @@
+{
+  "name": "backend-crud",
+  "version": "1.0.0",
+  "description": "",
+  "main": "api/serverless.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "node api/serverless.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.19.0",
+    "serverless-http": "^3.2.0"
+  }
+}
